@@ -1,0 +1,7 @@
+{
+  "name": "MaintenX",
+  "description": "AI-powered industrial maintenance knowledge platform",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

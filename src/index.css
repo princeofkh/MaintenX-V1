@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-neon-green: #4ade80;
+  --color-neon-yellow: #facc15;
+  --color-industrial-dark: #0a0f14;
+  --color-industrial-card: #111820;
+}
+
+@layer base {
+  body {
+    @apply bg-industrial-dark text-zinc-100;
+  }
+}
+
+@layer components {
+  .glow-border {
+    @apply border border-neon-green/30 shadow-[0_0_15px_rgba(74,222,128,0.15)];
+  }
+  
+  .neon-text {
+    @apply text-neon-green drop-shadow-[0_0_8px_rgba(74,222,128,0.5)];
+  }
+
+  .industrial-card {
+    @apply bg-industrial-card border border-zinc-800 rounded-lg;
+  }
+
+  .cyber-border {
+    position: relative;
+    border: 1px solid rgba(74, 222, 128, 0.3);
+    box-shadow: 0 0 20px rgba(74, 222, 128, 0.1);
+  }
+
+  .cyber-border::before,
+  .cyber-border::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #4ade80;
+  }
+
+  .cyber-border::before {
+    top: -2px;
+    left: -2px;
+    border-right: none;
+    border-bottom: none;
+  }
+
+  .cyber-border::after {
+    bottom: -2px;
+    right: -2px;
+    border-left: none;
+    border-top: none;
+  }
+}
